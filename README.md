@@ -2,7 +2,7 @@
 Information, stats, and bilingual (EN/CN) terminology database for fictional works. All content is open-source under CC BY 4.0. 用于虚构作品的信息与数值字段，以及相关的专有名词和术语的中英文对照词条库。所有内容在 CC BY 4.0 下开源。
 
 
-## 🌳Directory Tree 目录树
+## 🌳 Directory Tree 目录树
 
 ### 📝 info 信息
 不可量化的，值是文本形式
@@ -14,7 +14,7 @@ Information, stats, and bilingual (EN/CN) terminology database for fictional wor
 其他专有名词，术语
 
 
-## 🌱Open Source 开源共享
+## 🌱 Open Source 开源共享
 © 2026 yoku7hana. Licensed under CC BY 4.0.  
 所有内容在 CC BY 4.0 下开源。
 
