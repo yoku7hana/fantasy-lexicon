@@ -29,8 +29,8 @@ The author (yoku7hana) accepts no liability for any third-party use, adaptation,
 ## 🌿 List 列表
 
 ### 📂 info list 信息列表
-* [Species 种族](./info/info_species.csv)
-* [Species Group 种族分类](./info/info_species_group.csv)
+  - [Species 物种 - Overview 总览](info/species/)
+  - [Species 物种 - Data 数据表](info/species/info_species.csv)
 
 ### 📂 stat list 数值列表
 
