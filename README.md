@@ -33,8 +33,8 @@ The author (yoku7hana) accepts no liability for any third-party use, adaptation,
   - [Species 物种 - Data 数据表](info/species/info_species.csv)
 
 ### 📂 stat list 数值列表
- - [Knowledge 知识 - Overview 总览](info/knowledge/)
-  - [Knowledge 知识 - Data 数据表](info/knowledge/stat_knowledge.csv)
+ - [Knowledge 知识 - Overview 总览](stat/knowledge/)
+  - [Knowledge 知识 - Data 数据表](stat/knowledge/stat_knowledge.csv)
 
 ### 📂 vocab list 词汇列表
 
