@@ -299,3 +299,6 @@
 - LXSK_0265 Transmutation 转化术 [图标]() [MD](detail/LXSK_0265.md)
 - LXSK_0266 Inscription 铭文术 [图标]() [MD](detail/LXSK_0266.md)
 - LXSK_0267 Amrita_Magic 精华魔法 [图标]() [MD](detail/LXSK_0267.md)
+
+## Culinary 厨艺 [图标]() [MD](detail/LXSKG_0017.md)
+- LXSK_0268 Staple_Bread_Making 主食面包制作 [图标]() [MD](detail/LXSK_0268.md)
