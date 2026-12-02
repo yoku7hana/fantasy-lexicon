@@ -26,16 +26,16 @@ Free to use, share, adapt, and use commercially. Please give credit to yoku7hana
 The author (yoku7hana) does not endorse, participate in, or take responsibility for any third-party use, adaptation, or derivative works.  
 作者不对任何第三方使用、改编或衍生作品背书、参与或承担连带责任。使用者需自行承担相关责任。
 
-## 🌳 List 列表
+## 🌿 List 列表
 
-### info 信息
+### info list 信息列表
 * [Species 种族](./info/info_species.csv)
 * [Species Group 种族分类](./info/info_species_group.csv)
 
-### stat 数值
+### stat list 数值列表
 
 
-### vocab 词汇
+### vocab list 词汇列表
 
 
 
