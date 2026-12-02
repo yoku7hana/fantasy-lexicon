@@ -30,7 +30,7 @@ The author (yoku7hana) does not endorse, participate in, or take responsibility 
 
 ### info 信息
 * [Species 种族](./info/info_species.csv)
-* [Species Group 种族分类](./info/species_group.csv)
+* [Species Group 种族分类](./info/info_species_group.csv)
 
 ### stat 数值
 
