@@ -15,8 +15,6 @@ A bilingual (EN/CN) lexicon of enumerated information entries, numeric attribute
 **Proper nouns and terms.** Supplementary vocabulary outside info and stat.
 **专有名词与术语。** info 与 stat 之外的补充词汇。
 
-## 🌱Open Source 开源共享
-© 2026 yoku7hana. Licensed under CC BY 4.0.
 ## 🌱 Open Source 开源共享
 © 2026 yoku7hana. Licensed under CC BY 4.0.
 所有内容在 CC BY 4.0 下开源。
