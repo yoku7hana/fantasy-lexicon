@@ -1,8 +1,7 @@
 # fantasy-lexicon
 Information, stats, and bilingual (EN/CN) terminology database for fictional works. Open-source under CC BY 4.0. 用于虚构作品的信息与数值字段，以及相关的专有名词和术语的中英文对照词条库。所有内容在 CC BY 4.0 下开源。
 
-
-## 🌳Directory Tree 目录树
+## 🌳 Directory Tree 目录树
 
 ### 📝 info 信息
 Non-quantifiable. Values are textual.  
@@ -16,12 +15,30 @@ Quantifiable. Values are numerical.
 Other proper nouns and terminology.  
 其他专有名词，术语。
 
-
-## 🌱Open Source 开源共享
+## 🌱 Open Source 开源共享
 © 2026 yoku7hana. Licensed under CC BY 4.0.  
 所有内容在 CC BY 4.0 下开源。
 
 Free to use, share, adapt, and use commercially. Please give credit to yoku7hana.  
 自由使用、传播、修改，以及商业使用。请署名 yoku7hana。
+
+**⚠️ Disclaimer  免责声明**
+The author (yoku7hana) does not endorse, participate in, or take responsibility for any third-party use, adaptation, or derivative works.
+作者不对任何第三方使用、改编或衍生作品背书、参与或承担连带责任。使用者需自行承担相关责任。
+
+## 🌳 Directory Tree 列表
+
+### info 信息
+- species 种族
+
+### stat 数值
+
+
+### vocab 词汇
+
+
+
+
+
 
 
