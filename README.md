@@ -24,7 +24,7 @@ Free to use, share, adapt, and use commercially. Please give credit to yoku7hana
 
 **⚠️ Disclaimer  免责声明**  
 The author (yoku7hana) does not endorse, participate in, or take responsibility for any third-party use, adaptation, or derivative works.  
-作者不对任何第三方使用、改编或衍生作品背书、参与或承担连带责任。使用者需自行承担相关责任。
+作者（yoku7hana）不对任何第三方使用、改编或衍生作品背书、参与或承担连带责任。使用者需自行承担相关责任。
 
 ## 🌿 List 列表
 
