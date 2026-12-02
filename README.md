@@ -28,14 +28,14 @@ The author (yoku7hana) does not endorse, participate in, or take responsibility 
 
 ## 🌿 List 列表
 
-### info list 信息列表
+### 📂 info list 信息列表
 * [Species 种族](./info/info_species.csv)
 * [Species Group 种族分类](./info/info_species_group.csv)
 
-### stat list 数值列表
+### 📂 stat list 数值列表
 
 
-### vocab list 词汇列表
+### 📂 vocab list 词汇列表
 
 
 
