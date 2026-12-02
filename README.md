@@ -29,7 +29,8 @@ The author (yoku7hana) does not endorse, participate in, or take responsibility 
 ## 🌳 List 列表
 
 ### info 信息
-- species 种族
+* [Species 种族](./info/info_species.csv)
+* [Species Group 种族分类](./info/species_group.csv)
 
 ### stat 数值
 
