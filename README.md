@@ -1,30 +1,30 @@
 # fantasy-lexicon
-A bilingual (EN/CN) lexicon of enumerated information entries, numeric attribute keys, and proper nouns and terms for fictional works. All content is open-source under CC BY 4.0.  
+A bilingual (EN/CN) lexicon of enumerated information entries, numeric attribute keys, and proper nouns and terms for fictional works. All content is open-source under CC BY 4.0.<br>
 一个用于虚构作品的中英对照词条库，包含枚举信息条目、数值属性键，以及专有名词与术语。全部内容在 CC BY 4.0 下开源。
 
 ## 🌳 Directory Tree 目录树
 
 ### 📝 info 信息
-**Enumerated.** Each entry is one controlled value (e.g. Species: Human).  
+**Enumerated.** Each entry is one controlled value (e.g. Species: Human).<br>
 **枚举信息条目。** 每个条目是一个受控取值（如 Species: Human）。
 
 ### 📊 stat 数值
-**Numeric attribute keys.** Defines the key and its meaning; the value is supplied per use (e.g. Height: 70).  
+**Numeric attribute keys.** Defines the key and its meaning; the value is supplied per use (e.g. Height: 70).<br>
 **数值属性键。** 定义键及其含义，数值由使用处填写（如 Height: 70）。
 
 ### 🔤 vocab 词汇
-**Proper nouns and terms.** Supplementary vocabulary outside info and stat.  
-**专有名词与术语。** info 与 stat 之外的补充词汇。
+Proper nouns, terms, and notation systems. Supplementary content outside info and stat.<br>
+专有名词、术语与标记系统。info 与 stat 之外的补充内容。
 
 ## 🌱 Open Source 开源共享
-© 2026 yoku7hana. Licensed under CC BY 4.0.  
+© 2026 yoku7hana. Licensed under CC BY 4.0.
 所有内容在 CC BY 4.0 下开源。
 
-Free to use, share, adapt, and use commercially. Please give credit to yoku7hana.  
+Free to use, share, adapt, and use commercially. Please give credit to yoku7hana.<br>
 自由使用、传播、修改，以及商业使用。请署名 yoku7hana。
 
 **⚠️ Disclaimer 免责声明**
-The author (yoku7hana) accepts no liability for any third-party use, adaptation, or derivative works of this content.
+The author (yoku7hana) accepts no liability for any third-party use, adaptation, or derivative works of this content.<br>
 作者（yoku7hana）不对本内容的任何第三方使用、改编或衍生作品承担责任。
 
 ## 🌿 List 列表
