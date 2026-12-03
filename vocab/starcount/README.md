@@ -38,14 +38,3 @@ Stages 0-11 are ordinary values; stages 12-13 are transcendent. The scale runs 0
 ![断首像](glyphs/LXVS_0013.png) 女神的雕像失去头部。<br>
 ![暮星](glyphs/LXVS_0014.png) 夕阳和晚霞中那一抹极度悲伤的惨黄。
 
-
-
-
-
-
-
-
-
-
-
-
