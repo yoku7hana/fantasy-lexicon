@@ -3,7 +3,10 @@
 由星形推演而成的 14 个字形，以及相应的 14 个阶段，用于标注 stat 键的数值。
 
 ## Stage 阶段
-1. ![Mound Effigy](glyphs/LXVS_0001.png) Mound Effigy 山丘像 0 (0–9)<br>
+Stages 0-11 are ordinary values; stages 12-13 are transcendent. The scale runs 0-139, and 140 is left vacant — a value the counter can no longer mark. Exact values are marked as glyph + offset: Mound Effigy +5 = 5.<br>
+阶段 0 到11 是常规数值，阶段 12 到 13 是超越常规的数值。数值范围是 0 到 139，140 空置——这个数值已经无法用计数器标注。精确值的标注方式为 [ 字形 + 偏移 ] ：山丘像 +5 = 5。
+
+1. ![Mound Effigy](glyphs/LXVS_0001.png) Mound Effigy 山丘像 0 (0–9)
 2. ![Lozenge Star](glyphs/LXVS_0002.png) Lozenge Star 菱星 1 (10–19)
 3. ![Obelisk Effigy](glyphs/LXVS_0003.png) Obelisk Effigy 方尖像 2 (20–29)
 4. ![Shield Star](glyphs/LXVS_0004.png) Shield Star 盾星 3 (30–39)
@@ -18,6 +21,22 @@
 13. ![Headless Effigy](glyphs/LXVS_0013.png) Headless Effigy 断首像 12 (120–129)
 14. ![Evening Star](glyphs/LXVS_0014.png) Evening Star 暮星 13 (130–139)
 
+## Verses 诗句
+
+夜空下的山丘，一切的起点。<br>
+在山丘之上，人类建起了城堡。<br>
+高度繁荣的文明，为自身树立纪念碑。<br>
+观测到末日的预兆，制造徒劳的盾墙。<br>
+飞星坠落，毁灭一切。<br>
+黎明，天边又升起一颗晨星。<br>
+土地上长出大树。<br>
+星星还是幼年。<br>
+大树成长，开枝散叶。<br>
+那么渺小，却在风中飘摇。<br>
+大树变成了一尊女神的雕像。<br>
+女神。是避风港。<br>
+女神的雕像失去头部。<br>
+夕阳和晚霞中那一抹极度悲伤的惨黄。
 
 
 
