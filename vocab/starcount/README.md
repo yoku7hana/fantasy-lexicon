@@ -4,7 +4,7 @@
 
 ## Stage 阶段
 Stages 0-11 are ordinary values; stages 12-13 are transcendent. The scale runs 0-139, and 140 is left vacant — a value the counter can no longer mark. Exact values are marked as glyph + offset: Mound Effigy +5 = 5.<br>
-阶段 0 到11 是常规数值，阶段 12 到 13 是超越常规的数值。数值范围是 0 到 139，140 空置——这个数值已经无法用计数器标注。精确值的标注方式为 [ 字形 + 偏移 ] ：山丘像 +5 = 5。
+阶段 0 到11 是常规数值，阶段 12 到 13 是超越常规的数值。数值范围是 0 到 139，140 空置——这个数值已经无法用计数器标注。精确值的标注方式为 [ 字形 + 偏移 ]：山丘像 +5 = 5。
 
 1. ![Mound Effigy](glyphs/LXVS_0001.png) Mound Effigy 山丘像 0 (0-9)
 2. ![Lozenge Star](glyphs/LXVS_0002.png) Lozenge Star 菱星 1 (10-19)
