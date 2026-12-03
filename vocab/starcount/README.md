@@ -23,21 +23,20 @@ Stages 0-11 are ordinary values; stages 12-13 are transcendent. The scale runs 0
 
 ## Verses 诗句
 
-夜空下的山丘，一切的起点。<br>
-在山丘之上，人类建起了城堡。<br>
-高度繁荣的文明，为自身树立纪念碑。<br>
-观测到末日的预兆，制造徒劳的盾墙。<br>
-飞星坠落，毁灭一切。<br>
-黎明，天边又升起一颗晨星。<br>
-土地上长出大树。<br>
-星星还是幼年。<br>
-大树成长，开枝散叶。<br>
-那么渺小，却在风中飘摇。<br>
-大树变成了一尊女神的雕像。<br>
-女神。是避风港。<br>
-女神的雕像失去头部。<br>
-夕阳和晚霞中那一抹极度悲伤的惨黄。
-
+![山丘像](glyphs/LXVS_0001.png) 夜空下的山丘，一切的起点。<br>
+![菱星](glyphs/LXVS_0002.png) 在山丘之上，人类建起了城堡。<br>
+![方尖像](glyphs/LXVS_0003.png) 高度繁荣的文明，为自身树立纪念碑。<br>
+![盾星](glyphs/LXVS_0004.png) 观测到末日的预兆，制造徒劳的盾墙。<br>
+![星落像](glyphs/LXVS_0005.png) 飞星坠落，毁灭一切。<br>
+![晨星](glyphs/LXVS_0006.png) 黎明，天边又升起一颗晨星。<br>
+![月桂像](glyphs/LXVS_0007.png) 土地上长出大树。<br>
+![幼星](glyphs/LXVS_0008.png) 星星还是幼年。<br>
+![棕榈像](glyphs/LXVS_0009.png) 大树成长，开枝散叶。<br>
+![风星](glyphs/LXVS_0010.png) 那么渺小，却在风中飘摇。<br>
+![女神像](glyphs/LXVS_0011.png) 大树变成了一尊女神的雕像。<br>
+![长星](glyphs/LXVS_0012.png) 女神。是避风港。<br>
+![断首像](glyphs/LXVS_0013.png) 女神的雕像失去头部。<br>
+![暮星](glyphs/LXVS_0014.png) 夕阳和晚霞中那一抹极度悲伤的惨黄。
 
 
 
