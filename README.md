@@ -38,5 +38,6 @@ The author (yoku7hana) accepts no liability for any third-party use, adaptation,
   - [Knowledge 知识 - Data 数据表](stat/knowledge/stat_knowledge.csv)
 
 ### 📂 vocab list 词汇列表
-
+- [Starcount 星星计数器 - Overview 总览](vocab/starcount/)
+- [Starcount 星星计数器 - Data 数据表](vocab/starcount/vocab_starcount.csv)
 
