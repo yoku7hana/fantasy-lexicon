@@ -1,4 +1,4 @@
-LXSK_id,group,en_name,zh_name,description
+lxsk_id,group,en_name,zh_name,description
 LXSK_0001,Art,Literature,文学,"组织语言文字进行创作的水平。"
 LXSK_0002,Art,Poetry,诗歌,"创作韵律文本的水平。"
 LXSK_0003,Art,Recitation,朗诵,"有声呈现文本的水平。"
