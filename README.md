@@ -1,4 +1,4 @@
-# fantasy-lexicon
+# Fantasy Lexicon 幻想词库
 A bilingual (EN/CN) lexicon of enumerated information entries, numeric attribute keys, and proper nouns and terms for fictional works. All content is open-source under CC BY 4.0.<br>
 一个用于虚构作品的中英对照词条库，包含枚举信息条目、数值属性键，以及专有名词与术语。全部内容在 CC BY 4.0 下开源。
 

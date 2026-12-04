@@ -1,4 +1,4 @@
-# Data Schema 数据规范
+# Schema 规范
 
 前注：
 1. 最小单位 = 一个条目（一条 CSV 行）
