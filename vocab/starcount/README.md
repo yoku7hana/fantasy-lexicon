@@ -38,7 +38,7 @@ Stages 0-11 are ordinary values; stages 12-13 are transcendent. The scale runs 0
 ![断首像](glyphs/LXVS_0013.png) 女神的雕像失去头部。<br>
 ![暮星](glyphs/LXVS_0014.png) 夕阳和晚霞中那一抹极度悲伤的惨黄。
 
-## ## Design 设计
+## Design 设计
 
 Starting from a basic triangle (3 edges), the edge count increases while the top point is kept. Odd indices are flat-based effigies; even indices are radiating stars. Total edges = index + 2.<br>
 从基础的三角形（边数 3）开始，增加边数，并且保持顶端的尖角。序号为奇数的是平底的“像”，序号为偶数的是放射状的“星”。图形的总边数 = 序号 + 2。
@@ -48,8 +48,3 @@ From index 6 onward, standard n-pointed stars appear: index 6 is a four-pointed 
 
 Each glyph's fill colour begins at H230 (HSV, deep blue) for the Mound Effigy (index 1) and increases by 15 along the hue wheel for each stage, wrapping past 360 back to 0, until the Evening Star (index 14) ends at H65 (HSV, yellow with a faint green).<br>
 每个图形的固有色从山丘像（序号 1）的 H230（HSV，深蓝色）开始，在色相条上向右依次增加 15，中间会越过 H（HSV）的最大值 360，回到 0 继续增加，直到暮星（序号 14）的 H65（HSV，黄色微微偏绿）结束。
-
-
-
-
-

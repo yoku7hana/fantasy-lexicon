@@ -32,11 +32,11 @@
 - LXIS_0011 Weaver 编织者 [图标]() [MD](detail/LXIS_0011.md)
 - LXIS_0015 Plastai 塑造者 [图标]() [MD](detail/LXIS_0015.md)
 
-## Bipedal_Beast 直立兽 [图标]() [MD](detail/LXISG_0006.md)
+## Bipedal Beast 直立兽 [图标]() [MD](detail/LXISG_0006.md)
 - LXIS_0004 Wolfman 狼人 [图标]() [MD](detail/LXIS_0004.md)
 - LXIS_0010 Fishman 鱼人 [图标]() [MD](detail/LXIS_0010.md)
 - LXIS_0012 Pigman 猪人 [图标]() [MD](detail/LXIS_0012.md)
-- LXIS_0043 Tree_Walker 树人 [图标]() [MD](detail/LXIS_0043.md)
+- LXIS_0043 Tree Walker 树人 [图标]() [MD](detail/LXIS_0043.md)
 
 ## Animata 生命造物 [图标]() [MD](detail/LXISG_0007.md)
 - LXIS_0025 Yukki 雪人 [图标]() [MD](detail/LXIS_0025.md)
@@ -57,13 +57,13 @@
 - LXIS_0031 Mori 马灵 [图标]() [MD](detail/LXIS_0031.md)
 - LXIS_0032 Buta 猪灵 [图标]() [MD](detail/LXIS_0032.md)
 
-## Human_Faced_Being 人面者 [图标]() [MD](detail/LXISG_0012.md)
+## Human Faced Being 人面者 [图标]() [MD](detail/LXISG_0012.md)
 - LXIS_0033 Fishfacies 人面鱼 [图标]() [MD](detail/LXIS_0033.md)
 - LXIS_0034 Treefacies 人面树 [图标]() [MD](detail/LXIS_0034.md)
 - LXIS_0035 Flowerfacies 人面花 [图标]() [MD](detail/LXIS_0035.md)
 - LXIS_0036 Doorfacies 人面门 [图标]() [MD](detail/LXIS_0036.md)
 
-## Exotic_Creature 奇异生物 [图标]() [MD](detail/LXISG_0013.md)
+## Exotic Creature 奇异生物 [图标]() [MD](detail/LXISG_0013.md)
 - LXIS_0037 Unicorn 独角兽 [图标]() [MD](detail/LXIS_0037.md)
 - LXIS_0038 Fenghuang 凤凰 [图标]() [MD](detail/LXIS_0038.md)
 - LXIS_0039 Long 龙 [图标]() [MD](detail/LXIS_0039.md)
