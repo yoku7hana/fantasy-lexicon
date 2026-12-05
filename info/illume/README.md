@@ -1,7 +1,7 @@
 # Illume 色彩
 [Illume Group 色彩分组](A_group.csv)
 
-## Neutral 无色 [图标]() [MD](detail/LXIIG_0001.md)
+## Muted 少色 [图标]() [MD](detail/LXIIG_0001.md)
 
 ## Red 红 [图标]() [MD](detail/LXIIG_0002.md)
 
@@ -16,3 +16,5 @@
 ## Blue 蓝 [图标]() [MD](detail/LXIIG_0007.md)
 
 ## Violet 紫 [图标]() [MD](detail/LXIIG_0008.md)
+
+## Absolute 绝对色 [图标]() [MD](detail/LXIIG_0009.md)
