@@ -35,6 +35,7 @@ Each volume's production stage is marked with [Feathercount](vocab/feathercount/
 ### 📂 info list 信息列表
 
 ![Hatching 雏形](vocab/feathercount/glyphs/LXVF_0002.png)[Species 物种](info/species/)
+![Incubating 孵化中](vocab/feathercount/glyphs/LXVF_0001.png)[Illume 色彩](info/illume/)
 
 ###  📂 stat list 数值列表
 
