@@ -14,7 +14,7 @@ A bilingual (EN/CN) lexicon of enumerated information entries, numeric attribute
 
 ### 🔤 vocab 词汇
 Proper nouns, terms, and notation systems. Supplementary content outside info and stat.<br>
-专有名词、术语与标记系统。info 与 stat 之外的补充内容。
+**专有名词、术语与标记系统。**info 与 stat 之外的补充内容。
 
 ## 🌱 Open Source 开源共享
 © 2026 yoku7hana. Licensed under CC BY 4.0.
@@ -30,14 +30,14 @@ The author (yoku7hana) accepts no liability for any third-party use, adaptation,
 ## 🌿 List 列表
 Maturity 成熟度 : ![incubating 孵化中](maturity_1_incubating.png)incubating 孵化中 →![hatching 雏形](maturity_2_hatching.png) hatching 雏形 → ![fledged 足以飞翔](maturity_3_fledged.png)fledged 足以飞翔
 
-### info 信息
+### 📂 info list 信息列表
 
 ![hatching 雏形](maturity_2_hatching.png)[Species 物种](info/species/)
 
-###  stat 数值
+###  📂 stat list 数值列表
 
 ![hatching 雏形](maturity_2_hatching.png)[Knowledges 知识](stat/knowledge/)
 
-### vocab 词汇
+### 📂 vocab list 词汇列表
 
 ![fledged 足以飞翔](maturity_3_fledged.png)[Starcount 星星计数器](vocab/starcount/)
