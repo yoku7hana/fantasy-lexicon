@@ -27,19 +27,17 @@ Free to use, share, adapt, and use commercially. Please give credit to yoku7hana
 The author (yoku7hana) accepts no liability for any third-party use, adaptation, or derivative works of this content.<br>
 作者（yoku7hana）不对本内容的任何第三方使用、改编或衍生作品承担责任。
 
-## 🌿 List 列表📂
+## 🌿 List 列表
+Maturity 成熟度 : ![incubating 孵化中](maturity_1_incubating.png)incubating 孵化中 →![hatching 雏形](maturity_2_hatching.png) hatching 雏形 → ![fledged 足以飞翔](maturity_3_fledged.png)fledged 足以飞翔
 
-## 📂 info 信息
-| Volumn 册 | 状态 |
-|:---|:---:|
-[Species 物种](info/species/)|![Evening Star](tag2.png)
+### info 信息
 
+![hatching 雏形](maturity_2_hatching.png)[Species 物种](info/species/)
 
-## 📂 stat 数值
-| Volume 册 | 状态 |
-|:---|:---:|
-[Knowledges 知识](stat/knowledge/)|![Evening Star](tag2.png)
+###  stat 数值
 
+![hatching 雏形](maturity_2_hatching.png)[Knowledges 知识](stat/knowledge/)
 
-### 📂 vocab 词汇
-[Starcount 星星计数器](vocab/starcount/)![Evening Star](tag3.png)
+### vocab 词汇
+
+![fledged 足以飞翔](maturity_3_fledged.png)[Starcount 星星计数器](vocab/starcount/)
