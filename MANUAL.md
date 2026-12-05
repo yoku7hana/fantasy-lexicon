@@ -28,7 +28,7 @@ fantasy-lexicon / *collection* / *volume* / *row*<br>
 3. README.md，一级标题为《册》 [ English 中文 ]。
 
 在根 README 的对应 List 追加……
-- ````![Incubating 孵化中](vocab/feathercount/glyphs/LXVF_0001.png)[<volume> <册>](<collection>/<volume>/)````
+- ````![Incubating 孵化中](vocab/feathercount/glyphs/LXVF_0001.png) [<volume> <册>](<collection>/<volume>/)````
 
 [新建组](#新建组) 对行进行分类<br>
 [追加《行》](#追加行) 不分类
@@ -117,11 +117,11 @@ description（描述）列
 3. 存放源文件 A_frame.aseprite 和<br> A_sheet.aseprite 到 source/
 4. 存放导出文件：ID.png 和<br>A_sheet.png 到 glyphs/
 5. 有插画的，存放 ID.png 和<br>A.png 到 visual/
-6. 《册》README 里把````[图标]()````改成<br> ````[图标](glyphs/<ID>.png)````
+6. 《册》README 里把````[图标] ()````改成<br> ````[图标] (glyphs/<ID>.png)````
 
 以分组为目标的，
 1. 步骤中的 A = 分组
-2. 《册》README 里把二级标题 ````[图标]()````改成<br> ````[图标](glyphs/<组 ID>.png)````
+2. 《册》README 里把二级标题 ````[图标] ()````改成<br> ````[图标] (glyphs/<组 ID>.png)````
 
 ## 追加资料
 ````docs(<表>): write LX--_0000````<br>
