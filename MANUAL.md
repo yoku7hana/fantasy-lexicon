@@ -53,9 +53,9 @@ G 分组表的 ID 前缀 =
 
 
 ## 追加《行》
-```` data(<表>): add <en_name>````
-```` data(<表>): add LX--_0000-0000````
-```` data(<表>): add - group rows````
+```` data(<表>): add <en_name>````<br>
+```` data(<表>): add LX--_0000-0000````<br>
+```` data(<表>): add - group rows````<br>
 ```` data(<表>): add - rows````
 
 打开《表》CSV
@@ -81,9 +81,9 @@ description（描述）列
 - 无话可说的写“无需描述。”
 
 ## 修改《行》
-```` data(<表>): update <en_name>````
-```` data(<表>): update LX--_0000-0000````
-```` data(<表>): update - group rows````
+```` data(<表>): update <en_name>````<br>
+```` data(<表>): update LX--_0000-0000````<br>
+```` data(<表>): update - group rows````<br>
 ```` data(<表>): update - rows````
 
 同步进行
@@ -93,10 +93,10 @@ description（描述）列
 
 
 ## 删除《行》
-```` data(<表>): remove <en_name>````
-```` data(<表>): remove LX--_0000-0000````
-```` data(<表>): remove - group rows````
-```` data(<表>): remove - rows````
+```` data(<表>): remove <en_name>````<br>
+```` data(<表>): remove LX--_0000-0000````<br>
+```` data(<表>): remove - group rows````<br>
+```` data(<表>): remove - rows````<br>
 
 同步进行
 1. 《表》.CSV
@@ -105,7 +105,7 @@ description（描述）列
 4. 要删除素材的，<br>删除 detail glyphs visual 对应文件。
 
 ## 追加素材
-````art(<表>): add glyph <ID>````
+````art(<表>): add glyph <ID>````<br>
 ````art(<表>): add visual <ID>````
 
 在《册》文件夹下……
@@ -122,10 +122,8 @@ description（描述）列
 2. 《册》README 里把二级标题 ````[图标]()````改成<br> ````[图标](glyphs/<组 ID>.png)````
 
 ## 追加资料
-````docs(<表>): write LX--_0000````
+````docs(<表>): write LX--_0000````<br>
 ````docs(<表>): write LX--_0000-0000````
 
 打开 detail/<ID>.md……
 - 根据具体情况填写
-
-

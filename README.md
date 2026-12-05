@@ -42,5 +42,5 @@ Each volume's production stage is marked with [Feathercount](vocab/feathercount/
 
 ### 📂 vocab list 词汇列表
 
- ![Fledged 足以飞翔](vocab/feathercount/glyphs/LXVF_0003.png)[Starcount 星星计数器](vocab/starcount/)
+ ![Fledged 足以飞翔](vocab/feathercount/glyphs/LXVF_0003.png)[Starcount 星星计数器](vocab/starcount/)<br>
  ![Fledged 足以飞翔](vocab/feathercount/glyphs/LXVF_0003.png)[Feathercount 羽翼成熟度](vocab/feathercount/)
