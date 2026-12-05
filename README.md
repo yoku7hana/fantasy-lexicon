@@ -13,8 +13,8 @@ A bilingual (EN/CN) lexicon of enumerated information entries, numeric attribute
 **数值属性键。** 定义键及其含义，数值由使用处填写（如 Height: 70）。
 
 ### 🔤 vocab 词汇
-Proper nouns, terms, and notation systems. Supplementary content outside info and stat.<br>
-**专有名词、术语与标记系统。**info 与 stat 之外的补充内容。
+**Proper nouns, terms, and notation systems.** Supplementary content outside info and stat.<br>
+**专有名词、术语与标记系统。** info 与 stat 之外的补充内容。
 
 ## 🌱 Open Source 开源共享
 © 2026 yoku7hana. Licensed under CC BY 4.0.
