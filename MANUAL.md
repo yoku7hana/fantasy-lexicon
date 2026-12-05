@@ -16,7 +16,7 @@ fantasy-lexicon / *collection* / *volume* / *row*<br>
 [追加资料](#追加资料)
 
 ## 新建《册》
-```` feat(<合集>): create <册> ````
+````feat(<合集>): create <册>````
 
 在《合集》文件夹下新建……
 - 《册》文件夹，命名为 A，A =《册》。
@@ -35,7 +35,7 @@ fantasy-lexicon / *collection* / *volume* / *row*<br>
 
 
 ## 新建组
-```` feat(<合集>/<册>): create <组> ````
+````feat(<合集>/<册>): create <组>````
 
 在《册》文件夹下新建……
 - 分组 CSV，命名为 A_group,<br>A =《表》。
@@ -55,10 +55,10 @@ G 分组表的 ID 前缀 =
 
 
 ## 追加《行》
-```` data(<表>): add <en_name>````<br>
-```` data(<表>): add LX--_0000-0000````<br>
-```` data(<表>): add - group rows````<br>
-```` data(<表>): add - rows````
+````data(<表>): add <en_name>````<br>
+````data(<表>): add LX--_0000-0000````<br>
+````data(<表>): add - group rows````<br>
+````data(<表>): add - rows````
 
 打开《表》CSV
 1. 求 A，A = 现有 ID 最大值
@@ -83,10 +83,10 @@ description（描述）列
 - 无话可说的写“无需描述。”
 
 ## 修改《行》
-```` data(<表>): update <en_name>````<br>
-```` data(<表>): update LX--_0000-0000````<br>
-```` data(<表>): update - group rows````<br>
-```` data(<表>): update - rows````
+````data(<表>): update <en_name>````<br>
+````data(<表>): update LX--_0000-0000````<br>
+````data(<表>): update - group rows````<br>
+````data(<表>): update - rows````
 
 同步进行
 1. 《表》.CSV
@@ -95,10 +95,10 @@ description（描述）列
 
 
 ## 删除《行》
-```` data(<表>): remove <en_name>````<br>
-```` data(<表>): remove LX--_0000-0000````<br>
-```` data(<表>): remove - group rows````<br>
-```` data(<表>): remove - rows````<br>
+````data(<表>): remove <en_name>````<br>
+````data(<表>): remove LX--_0000-0000````<br>
+````data(<表>): remove - group rows````<br>
+````data(<表>): remove - rows````<br>
 
 同步进行
 1. 《表》.CSV
