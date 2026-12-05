@@ -42,6 +42,4 @@ The author (yoku7hana) accepts no liability for any third-party use, adaptation,
 
 
 ### 📂 vocab 词汇
-| Volumn 册 | 状态 |
-|:---|:---:|
-[Starcount 星星计数器](vocab/starcount/)|![Evening Star](tag3.png)
+[Starcount 星星计数器](vocab/starcount/)![Evening Star](tag3.png)
