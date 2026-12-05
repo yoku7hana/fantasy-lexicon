@@ -27,17 +27,21 @@ Free to use, share, adapt, and use commercially. Please give credit to yoku7hana
 The author (yoku7hana) accepts no liability for any third-party use, adaptation, or derivative works of this content.<br>
 作者（yoku7hana）不对本内容的任何第三方使用、改编或衍生作品承担责任。
 
-## 🌿 List 列表
+## 🌿 List 列表📂
 
-### 📂 info list 信息列表
-  - [Species 物种 - Overview 总览](info/species/)
-  - [Species 物种 - Data 数据表](info/species/info_species.csv)
+## 📂 info 信息
+| Volumn 册 | 状态 |
+|:---|:---:|
+[Species 物种](info/species/)|![Evening Star](tag2.png)
 
-### 📂 stat list 数值列表
- - [Knowledge 知识 - Overview 总览](stat/knowledge/)
-  - [Knowledge 知识 - Data 数据表](stat/knowledge/stat_knowledge.csv)
 
-### 📂 vocab list 词汇列表
-- [Starcount 星星计数器 - Overview 总览](vocab/starcount/)
-- [Starcount 星星计数器 - Data 数据表](vocab/starcount/vocab_starcount.csv)
+## 📂 stat 数值
+| Volume 册 | 状态 |
+|:---|:---:|
+[Knowledges 知识](stat/knowledge/)|![Evening Star](tag2.png)
 
+
+### 📂 vocab 词汇
+| Volumn 册 | 状态 |
+|:---|:---:|
+[Starcount 星星计数器](vocab/starcount/)|![Evening Star](tag3.png)
