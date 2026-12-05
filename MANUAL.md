@@ -22,7 +22,7 @@ fantasy-lexicon / *collection* / *volume* / *row*<br>
 - 《册》文件夹，命名为 A，A =《册》。
 
 打开《册》文件夹，新建……
-1. 3 个文件夹，分别命名为 <br>detail glyphs visual，各放一个 .gitkeep
+1. 3 个文件夹，分别命名为 <br>detail glyphs visual，各放一个 ````.gitkeep````
 2. 《表》CSV，命名为 A_B，<br>A =《合集》，B =《册》。
 3. README.md，一级标题为《册》 [ English 中文 ]。
 
