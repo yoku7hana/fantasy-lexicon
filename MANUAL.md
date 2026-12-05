@@ -46,7 +46,7 @@ G 分组表的 ID 前缀 =
 
 在《册》README，追加……
 1. 链接 ````[<voulume> Group <册>分组](A_group.csv)````在一级标题下。
-2. 二级标题为组名 [ English 中文 ]。
+2. 二级标题为````<En Name> <中文名> [icon 图标](glyphs/<组 id>.png) [MD](detail/<组 id>.md)。````
 
 在同《册》的《表》中，插入……
 - group 列在 id 列和 en_name 列之间
