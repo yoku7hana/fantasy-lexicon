@@ -30,18 +30,18 @@ The author (yoku7hana) accepts no liability for any third-party use, adaptation,
 ## 🌿 List 列表
 Each volume's production stage is marked with [Feathercount](vocab/feathercount/).<br>
 各册的制作阶段使用[羽翼成熟度](vocab/feathercount/)标注。<br>
-![Incubating 孵化中](vocab/feathercount/glyphs/LXVF_0001.png)Incubating 孵化中 →![Hatching 雏形](vocab/feathercount/glyphs/LXVF_0002.png)Hatching 雏形 → ![Fledged 足以飞翔](vocab/feathercount/glyphs/LXVF_0003.png)Fledged 足以飞翔
+![Incubating 孵化中](vocab/feathercount/glyphs/LXVF_0001.png) Incubating 孵化中 →![Hatching 雏形](vocab/feathercount/glyphs/LXVF_0002.png) Hatching 雏形 → ![Fledged 足以飞翔](vocab/feathercount/glyphs/LXVF_0003.png) Fledged 足以飞翔
 
 ### 📂 info list 信息列表
 
-1. ![Hatching 雏形](vocab/feathercount/glyphs/LXVF_0002.png)[Species 物种](info/species/)
-2. ![Incubating 孵化中](vocab/feathercount/glyphs/LXVF_0001.png)[Illume 色彩](info/illume/)
+1. ![Hatching 雏形](vocab/feathercount/glyphs/LXVF_0002.png) [Species 物种](info/species/)
+2. ![Incubating 孵化中](vocab/feathercount/glyphs/LXVF_0001.png) [Illume 色彩](info/illume/)
 
 ### 📂 stat list 数值列表
 
-1. ![Hatching 雏形](vocab/feathercount/glyphs/LXVF_0002.png)[Knowledge 知识](stat/knowledge/)
+1. ![Hatching 雏形](vocab/feathercount/glyphs/LXVF_0002.png) [Knowledge 知识](stat/knowledge/)
 
 ### 📂 vocab list 词汇列表
 
- 2. ![Fledged 足以飞翔](vocab/feathercount/glyphs/LXVF_0003.png)[Starcount 星星计数器](vocab/starcount/)<br>
-2. ![Fledged 足以飞翔](vocab/feathercount/glyphs/LXVF_0003.png)[Feathercount 羽翼成熟度](vocab/feathercount/)
+ 2. ![Fledged 足以飞翔](vocab/feathercount/glyphs/LXVF_0003.png) [Starcount 星星计数器](vocab/starcount/)<br>
+2. ![Fledged 足以飞翔](vocab/feathercount/glyphs/LXVF_0003.png) [Feathercount 羽翼成熟度](vocab/feathercount/)
