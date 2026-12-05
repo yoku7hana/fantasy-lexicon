@@ -28,16 +28,16 @@ The author (yoku7hana) accepts no liability for any third-party use, adaptation,
 作者（yoku7hana）不对本内容的任何第三方使用、改编或衍生作品承担责任。
 
 ## 🌿 List 列表
-Maturity 成熟度 : ![incubating 孵化中](maturity_1_incubating.png)incubating 孵化中 →![hatching 雏形](maturity_2_hatching.png) hatching 雏形 → ![fledged 足以飞翔](maturity_3_fledged.png)fledged 足以飞翔
+Feathercount 羽翼成熟度 : ![incubating 孵化中](vocab/feathercount/glyphs/LXVF_0001.png)incubating 孵化中 →![hatching 雏形](vocab/feathercount/glyphs/LXVF_0002.png)hatching 雏形 → ![fledged 足以飞翔](vocab/feathercount/glyphs/LXVF_0003.png)fledged 足以飞翔
 
 ### 📂 info list 信息列表
 
-![hatching 雏形](maturity_2_hatching.png)[Species 物种](info/species/)
+![hatching 雏形](vocab/feathercount/glyphs/LXVF_0002.png)[Species 物种](info/species/)
 
 ###  📂 stat list 数值列表
 
-![hatching 雏形](maturity_2_hatching.png)[Knowledges 知识](stat/knowledge/)
+![hatching 雏形](vocab/feathercount/glyphs/LXVF_0002.png)[Knowledges 知识](stat/knowledge/)
 
 ### 📂 vocab list 词汇列表
 
-![fledged 足以飞翔](maturity_3_fledged.png)[Starcount 星星计数器](vocab/starcount/)
+ ![fledged 足以飞翔](vocab/feathercount/glyphs/LXVF_0003.png)[Starcount 星星计数器](vocab/starcount/)
