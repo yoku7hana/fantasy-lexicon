@@ -1,5 +1,5 @@
 # Illume 色彩
-[Illume Group 色彩分组](A_group.csv)
+[Illume Group 色彩分组](info_illume_group.csv)
 
 ## Muted 少色 [图标]() [MD](detail/LXIIG_0001.md)
 
