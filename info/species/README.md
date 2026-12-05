@@ -49,7 +49,7 @@
 
 ## Aliena 异生物 [图标]() [MD](detail/LXISG_0010.md)
 
-## Spirit_Shifter 人形妖怪 [图标]() [MD](detail/LXISG_0011.md)
+## Spirit Shifter 人形妖怪 [图标]() [MD](detail/LXISG_0011.md)
 - LXIS_0027 [图标]() Chono 狼灵 [MD](detail/LXIS_0027.md)
 - LXIS_0028 [图标]() Arbor 树灵 [MD](detail/LXIS_0028.md)
 - LXIS_0029 [图标]() Huli 狐妖 [MD](detail/LXIS_0029.md)
@@ -71,7 +71,7 @@
 - LXIS_0041 [图标]() Coralluu 鱼龙 [MD](detail/LXIS_0041.md)
 - LXIS_0042 [图标]() Kunpeng 鲲鹏 [MD](detail/LXIS_0042.md)
 
-## Dimensional_Being 维度生物 [图标]() [MD](detail/LXISG_0014.md)
+## Dimensional Being 维度生物 [图标]() [MD](detail/LXISG_0014.md)
 - LXIS_0044 [图标]() Amrita 精华 [MD](detail/LXIS_0044.md)
 - LXIS_0045 [图标]() Dawa 灵力 [MD](detail/LXIS_0045.md)
 - LXIS_0046 [图标]() Mana 魔力 [MD](detail/LXIS_0046.md)
