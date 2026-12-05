@@ -24,6 +24,7 @@ fantasy-lexicon / *collection* / *volume* / *row*<br>
 打开《册》文件夹，新建……
 1. 3 个文件夹，分别命名为 <br>detail glyphs visual，各放一个 ````.gitkeep````
 2. 《表》CSV，命名为 A_B，<br>A =《合集》，B =《册》。
+3. ````lx--_id,en_name,zh_name,description````
 3. README.md，一级标题为《册》 [ English 中文 ]。
 
 在根 README 的对应 List 追加……
@@ -38,6 +39,7 @@ fantasy-lexicon / *collection* / *volume* / *row*<br>
 
 在《册》文件夹下新建……
 - 分组 CSV，命名为 A_group,<br>A =《表》。
+- ````lx--g_id,en_name,zh_name,description````
 
 G 分组表的 ID 前缀 =
 - 对应《册》的 ID 前缀 + G
