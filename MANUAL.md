@@ -61,7 +61,7 @@ G 分组表的 ID 前缀 =
 ````data(<表>): add - rows````
 
 打开《表》CSV
-1. 求 A，A = 现有 ID 最大值
+1. 求 A，A = 现有 ID 最大值<br>````(Import-Csv info/species/info_species.csv).lxis_id | Sort-Object | Select-Object -Last 1````
 2. 追加《行》的 ID = A + 1
 3. 填入每列对应的值
 
