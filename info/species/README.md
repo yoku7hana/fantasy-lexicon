@@ -13,6 +13,7 @@
 - LXIS_0022 [图标]() Alanthrope 翼人 [MD](detail/LXIS_0022.md)
 - LXIS_0023 [图标]() Shademan 阴影人 [MD](detail/LXIS_0023.md)
 - LXIS_0024 [图标]() Yeti 雪怪 [MD](detail/LXIS_0024.md)
+- LXIS_0052 [icon 图标](glyphs/LXIS_0052.png) Inscriber 铭刻者 [MD](detail/LXIS_0052.md)
 
 ## Therianthrope 化形者 [图标]() [MD](detail/LXISG_0003.md)
 - LXIS_0002 [图标]() Werewolf 人狼 [MD](detail/LXIS_0002.md)
