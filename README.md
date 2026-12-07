@@ -17,7 +17,7 @@ A bilingual (EN/CN) lexicon of enumerated information entries, numeric attribute
 **专有名词、术语与标记系统。** info 与 stat 之外的补充内容。
 
 ## 🌱 Open Source 开源共享
-© 2026 yoku7hana. Licensed under CC BY 4.0.
+© 2026 yoku7hana. Licensed under CC BY 4.0.<br>
 所有内容在 CC BY 4.0 下开源。
 
 Free to use, share, adapt, and use commercially. Please give credit to yoku7hana.<br>
