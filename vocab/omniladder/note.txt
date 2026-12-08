@@ -20,5 +20,21 @@ ____________________
 3 Patch 片[B]
 4 Spot 点
 ____________________
-#3
+#3 note(dist)
+1 District 大型片区
+2 Quarter 片区, Precinct 地标一带
+3 Neighborhood 邻里, Block 街区, Estate 建筑群, Park 公园
+4 Square 大型广场
+
+____________________
+#4 note(road)[P]
+A Arterial 主干道, L Collector 次干道, S Branch 支路,
+N Lane 巷, V Drive 内路, W Trail 小径
+X Intersection 交叉口
+
+T Terminus 清晰结束
+I Indeterminate 模糊结束
+Pr passes through / traverse 经过地标
+a X b a cross b ab交叉口
+
 
