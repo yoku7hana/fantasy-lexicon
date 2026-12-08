@@ -16,9 +16,7 @@ ____________________
 #2 note(...)
 1 Complex 建筑落, Compound 院落
 - lane 巷[P]
-2 Plaza 广场[B], Lot 空地[B], Ground 场地[B], Court 院[B], Building 建筑
-3 Patch 片
+2 Plaza 广场[B], Lot 空地[B], Ground 场地[B], Court 院场[B],Yard 院[B], Building 建筑
+3 Patch 片[B]
 4 Point 点
 
-some texts
-Complex(functional) 建筑落(功能) Compound(rural) 院落(乡村)
