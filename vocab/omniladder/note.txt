@@ -13,4 +13,12 @@ is 即是(1 is 3)
 path 通道
 area 间
 ____________________
-#2
+#2 note(...)
+Complex 建筑落 Compound 院落
+
+
+
+
+some texts
+Complex(functional) 建筑落(功能) Compound(rural) 院落(乡村)
+____________________
