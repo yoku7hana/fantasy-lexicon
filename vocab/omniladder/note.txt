@@ -4,7 +4,7 @@ ____________________
 2 Floor 楼层, Stair 楼梯[P]
 3 Unit 户, Platform 平台, Corridor 廊[B]
 4 Room 室
-5 Point 点
+5 Spot 点
 
 hold 包含(1 hold 2)
 leap 跳进(1 leap 5)
@@ -13,10 +13,12 @@ is 即是(1 is 3)
 path 通道
 area 间
 ____________________
-#2 note(...)
+#2 note(com)
 1 Complex 建筑落, Compound 院落
 - lane 巷[P]
 2 Plaza 广场[B], Lot 空地[B], Ground 场地[B], Court 院场[B],Yard 院[B], Building 建筑
 3 Patch 片[B]
-4 Point 点
+4 Spot 点
+____________________
+#3
 
