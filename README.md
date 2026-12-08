@@ -45,3 +45,4 @@ Each volume's production stage is marked with [Feathercount](vocab/feathercount/
 
  2. ![Fledged 足以飞翔](vocab/feathercount/glyphs/LXVF_0003.png) [Starcount 星星计数器](vocab/starcount/)<br>
 2. ![Fledged 足以飞翔](vocab/feathercount/glyphs/LXVF_0003.png) [Feathercount 羽翼成熟度](vocab/feathercount/)
+3. ![Incubating 孵化中](vocab/feathercount/glyphs/LXVF_0001.png) [Omniladder 世界阶梯](vocab/omniladder/)
