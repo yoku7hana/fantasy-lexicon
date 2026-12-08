@@ -1,4 +1,4 @@
-lxvs_id,en_name,zh_name,stage,description
+lxvf_id,en_name,zh_name,stage,description
 LXVF_0001,Incubating,孵化中,0,"-"
 LXVF_0002,Hatching,雏形,1,"-"
 LXVF_0003,Fledged,足以飞翔,2,"-"
