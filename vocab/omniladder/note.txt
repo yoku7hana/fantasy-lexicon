@@ -1,37 +1,60 @@
+Omniladder
+从一切的空间之前的0层Omni，向下抵达一粒微尘所在地的世界阶梯。
 ____________________
-#1 note(building)
-1 Building 建筑
-2 Floor 楼层, Stair 楼梯[P]
-3 Unit 户, Platform 平台, Corridor 廊[B]
-4 Room 室
-5 Spot 点
-
-hold 包含(1 hold 2)
-leap 跳进(1 leap 5)
-is 即是(1 is 3)
-
-path 通道
-area 间
+Ladder  0: Omni
+Ladder -1: Plane 位面
+Ladder -2: Division 部洲, Passage 海度
+Ladder -3: Land 国度, Region 地区, Umi 大海, Sea 海域
+Ladder -4: Sector 部分
+Ladder -5: Zone 地带
 ____________________
-#2 note(...)
-1 Complex 建筑落, Compound 院落
-- lane 巷[P]
-2 Plaza 广场[B], Lot 空地[B], Ground 场地[B], Court 院[B], Building 建筑
-3 Patch 片
-4 Spot 点
-
-some texts
-Complex(functional) 建筑落(功能) Compound(rural) 院落(乡村)
+A
 ____________________
-
+Ladder -6 A: Megalopolis 泛城市
 ____________________
-#1 note(building)
-1 Building 建筑
-2 Floor 楼层, Stair 楼梯[P]
-3 Unit 户, Platform 平台, Corridor 廊[B]
-4 Room 室
-5 Spot 点
-
+Ladder -7 A: Metropolis 都市, Satellite 卫星城 Suburb 郊区
+____________________
+Ladder -8 A: District 大型片区, Large Precinct 大型地标一带
+____________________
+Ladder -9 A: Quarter 片区, Precinct 地标一带, Village 村庄, Town 镇, Large Facility 大型设施, Large Waterbody 大型水体
+____________________
+Ladder -10 A: Neighborhood 邻里, Block 街区, Estate 建筑群, Facility 设施, Waterbody 水体, Canal 水道
+____________________
+Ladder -11 A: Square 大型广场, Complex 建筑落, Compound 院落
+____________________
+Ladder -12 A: Plaza 广场, Lot 空地, Ground 场地, Court 院场,Yard 院, Building 建筑
+____________________
+Ladder -13 A: Patch 片, Floor 楼层, Stair 楼梯
+____________________
+Ladder -14 A: Unit 户, Platform 平台, Corridor 廊
+____________________
+Ladder -15 A: Room 室
+____________________
+Ladder -16 A: Spot 点
+____________________
+B
+____________________
+Ladder -6 B: Great River 大型河流, Great Lake 巨型湖泊, Mountain Range 山脉, Great Basin 大型盆地, Great Forest 大型森林, Great Bay 大型港湾, Great Island 大型岛屿, Great Shore 大型海边, Great Cave 大型洞穴, Great Grassland 大型草地，Great Wetland 大型湿地, Great Highland 大型高地, Great Flatland 大型平地, Great Hills 大型山丘，Great Sands 大型沙地
+____________________
+Ladder -7 B: Valley 山谷, Peak 山顶，Slope 山腰, Basin 盆地, Forest 森林, Bay 港湾, Island 岛屿, Seaside 海边, Cave 洞穴, Grassland 草地, Wetland 湿地, Highland 高地, Flatland 平地, Hill 山丘，Sands 沙地, River 河流
+____________________
+Ladder -8 B: Wild 原野, Field 田野, Woods 树林, Islet 小岛, Knoll 小山丘, Shore 海滨，Riverside 河畔, Stream 溪，Pond 池
+____________________
+Ladder -9 B: Top 顶部, Boundary 交界, Edge 边缘, Foot 麓，Ridge 脊, Strand 滩
+____________________
+Ladder -10 B: Locus 所在地
+____________________
+Tool
+____________________
+A_Arterial 主干道, L_Collector 次干道, S_Feeder 支路, M_Way 道, N_Lane 巷, V_Drive 内路, W_Trail 小径, Intersection 交叉口
+____________________
+ALSMNVWX
+____________________
+T Terminus 清晰结束
+I Indeterminate 模糊结束
+Pr Passes Through 经过地标
+a X b a cross b ab交叉口
+____________________
 hold 包含(1 hold 2)
 leap 跳进(1 leap 5)
 is 即是(1 is 3)
@@ -39,36 +62,3 @@ is 即是(1 is 3)
 path 通道
 area 间
 both 兼具
-____________________
-#2 note(com)
-1 Complex 建筑落, Compound 院落
-- lane 巷[P]
-2 Plaza 广场[B], Lot 空地[B], Ground 场地[B], Court 院场[B],Yard 院[B], Building 建筑
-3 Patch 片[B]
-接 #1 note(building)
-____________________
-#3 note(dist)
-1 District 大型片区, Large Precinct 大型地标一带
-2 Quarter 片区, Precinct 地标一带, Village 村庄, Town 镇, Large Facility 大型设施
-3 Neighborhood 邻里, Block 街区, Estate 建筑群, Facility 设施
-4 Square 大型广场
-接 #2 note(com)
-____________________
-#4 note(road)[P]
-A Arterial 主干道, L Collector 次干道, S Branch 支路,
-M Way 道, N Lane 巷,
-V Drive 内路, W Trail 小径
-X Intersection 交叉口
-
-T Terminus 清晰结束
-I Indeterminate 模糊结束
-Pr passes through / traverse 经过地标
-a X b a cross b ab交叉口
-____________________
-#5 note(Megalopolis)
-1 Megalopolis 泛城市
-2 Metropolis 都市 Satellite 卫星城 Suburb 郊区
-接 #3 note(dist)
-____________________
-#6 note(water)[P]
-
