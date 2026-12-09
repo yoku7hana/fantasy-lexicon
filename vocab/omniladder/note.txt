@@ -67,5 +67,8 @@ a X b a cross b ab交叉口
 ____________________
 #5 note(Megalopolis)
 1 Megalopolis 泛城市
-2 Metropolis 都市 Subcity 下级城市 Suburb 郊区
+2 Metropolis 都市 Satellite 卫星城 Suburb 郊区
 接 #3 note(dist)
+____________________
+#6 note(water)[P]
+
