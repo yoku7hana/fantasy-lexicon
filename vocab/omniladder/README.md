@@ -30,23 +30,23 @@
 
 ## Notation
 
-ALSMNVWX
+A L S M N V W X
 
-A_Arterial 主干道
-L_Collector 次干道
-S_Feeder 支路
-M_Way 道
-N_Lane 巷
-V_Drive 内路
-W_Trail 小径
-X_Intersection 交叉口
+A Arterial 主干道<br>
+L Collector 次干道<br>
+S Feeder 支路<br>
+M Way 道<br>
+N Lane 巷<br>
+V Drive 内路<br>
+W Trail 小径<br>
+X Intersection 交叉口
 
-T Terminus 清晰结束
-I Indeterminate 模糊结束
-Pr Passes Through 经过地标
+T Terminus 清晰结束<br>
+I Indeterminate 模糊结束<br>
+Pr Passes Through 经过地标<br>
 a X b a cross b ab交叉口
 
-hold 包含(A hold B)
-leap 跳进(A leap C)
+hold 包含(A hold B)<br>
+leap 跳进(A leap C)<br>
 is 即是(A is B)
 
