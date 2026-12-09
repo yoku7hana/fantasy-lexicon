@@ -1,6 +1,6 @@
 lxii_id,group,en_name,zh_name,description
-LXII_0001,Cyan,Turquoise,绿松石色,"既不偏绿也不偏蓝，比真正的绿松石更明亮。"
-LXII_0002,Yellow,Golden_Yellow,金黄色,"微微偏绿，承载着质朴古旧的思念与回忆。"
-LXII_0003,Muted,Dress_White,衣裙白,"-"
-LXII_0004,Muted,Cloth_Brown,粗布褐,"-"
-LXII_0005,Muted,Ivory,象牙白,"-"
+LXII_0001,LXIIG_0006,Turquoise,绿松石色,"既不偏绿也不偏蓝，比真正的绿松石更明亮。"
+LXII_0002,LXIIG_0004,Golden_Yellow,金黄色,"微微偏绿，承载着质朴古旧的思念与回忆。"
+LXII_0003,LXIIG_0001,Dress_White,衣裙白,"-"
+LXII_0004,LXIIG_0001,Cloth_Brown,粗布褐,"-"
+LXII_0005,LXIIG_0001,Ivory,象牙白,"-"
