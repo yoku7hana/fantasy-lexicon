@@ -1,12 +1,12 @@
 # info_species  (52)
 
-## 无  (1)
+## None 无  (1)
 
 | lxis_id | en_name | zh_name | description |
 |---|---|---|---|
 | LXIS_0001 | Human | 人类 | 无需描述。 |
 
-## 旁支  (9)
+## Offshoot 旁支  (9)
 
 | lxis_id | en_name | zh_name | description |
 |---|---|---|---|
@@ -20,7 +20,7 @@
 | LXIS_0024 | Yeti | 雪怪 | 一身白毛的人。 |
 | LXIS_0052 | Inscriber | 铭刻者 | 长着视孔和硬质躯壳的人。 |
 
-## 化形者  (4)
+## Therianthrope 化形者  (4)
 
 | lxis_id | en_name | zh_name | description |
 |---|---|---|---|
@@ -29,7 +29,7 @@
 | LXIS_0014 | Werepig | 人猪 | 能化形为猪的人。 |
 | LXIS_0016 | Weresnake | 人蛇 | 能化身为蛇的人。 |
 
-## 换头人  (4)
+## Cephalanthrope 换头人  (4)
 
 | lxis_id | en_name | zh_name | description |
 |---|---|---|---|
@@ -38,7 +38,7 @@
 | LXIS_0007 | Taurocephalus | 牛头人 | 长着牛头的人。 |
 | LXIS_0013 | Choerocephalus | 猪头人 | 长着猪头的人。 |
 
-## 半形者  (4)
+## Mixanthropos 半形者  (4)
 
 | lxis_id | en_name | zh_name | description |
 |---|---|---|---|
@@ -47,7 +47,7 @@
 | LXIS_0011 | Weaver | 编织者 | 上半身是人，下半身是巨型蜘蛛。 |
 | LXIS_0015 | Plastai | 塑造者 | 上半身是人，下半身是蛇。 |
 
-## 直立兽  (4)
+## Bipedal_Beast 直立兽  (4)
 
 | lxis_id | en_name | zh_name | description |
 |---|---|---|---|
@@ -56,20 +56,20 @@
 | LXIS_0012 | Pigman | 猪人 | 直立行走的猪。 |
 | LXIS_0043 | Tree_Walker | 树人 | 长着木质四肢，直立行走的树。 |
 
-## 生命造物  (2)
+## Animata 生命造物  (2)
 
 | lxis_id | en_name | zh_name | description |
 |---|---|---|---|
 | LXIS_0025 | Yukki | 雪人 | 雪堆成的人偶，具有了生命。 |
 | LXIS_0026 | Structurxa | 城灵 | 房屋、城墙等建筑，具有了生命。 |
 
-## 衍生物  (1)
+## Derivata 衍生物  (1)
 
 | lxis_id | en_name | zh_name | description |
 |---|---|---|---|
 | LXIS_0051 | Sourceworm | 源虫 | 具有魔力的蠕虫。 |
 
-## 人形妖怪  (6)
+## Spirit_Shifter 人形妖怪  (6)
 
 | lxis_id | en_name | zh_name | description |
 |---|---|---|---|
@@ -80,7 +80,7 @@
 | LXIS_0031 | Mori | 马灵 | 能化形为人的马。 |
 | LXIS_0032 | Buta | 猪灵 | 能化形为人的猪。 |
 
-## 人面者  (4)
+## Human_Faced_Being 人面者  (4)
 
 | lxis_id | en_name | zh_name | description |
 |---|---|---|---|
@@ -89,7 +89,7 @@
 | LXIS_0035 | Flowerfacies | 人面花 | 长着人脸的花。 |
 | LXIS_0036 | Doorfacies | 人面门 | 长着人脸的门。 |
 
-## 奇异生物  (6)
+## Exotic_Creature 奇异生物  (6)
 
 | lxis_id | en_name | zh_name | description |
 |---|---|---|---|
@@ -100,7 +100,7 @@
 | LXIS_0041 | Coralluu | 鱼龙 | 长着珊瑚般犄角，与大海关系密切，兼具龙与飞龙特征的生物。 |
 | LXIS_0042 | Kunpeng | 鲲鹏 | 有时候是在高空飞翔的大鹏鸟，有时候是在深海遨游的巨型鱼。 |
 
-## 维度生物  (7)
+## Dimensional_Being 维度生物  (7)
 
 | lxis_id | en_name | zh_name | description |
 |---|---|---|---|

@@ -1,6 +1,6 @@
 # stat_knowledge  (268)
 
-## 艺术  (20)
+## Art 艺术  (20)
 
 | lxsk_id | en_name | zh_name | description |
 |---|---|---|---|
@@ -25,7 +25,7 @@
 | LXSK_0019 | Dance | 舞蹈 | 艺术性呈现姿态动作的水平。 |
 | LXSK_0020 | Acting | 表演 | 塑造虚构角色与情境的水平。 |
 
-## 医疗  (13)
+## Medicine 医疗  (13)
 
 | lxsk_id | en_name | zh_name | description |
 |---|---|---|---|
@@ -43,7 +43,7 @@
 | LXSK_0032 | Arcane_Medicine | 奥术医学 | 运用魔法医疗知识的水平。 |
 | LXSK_0033 | Mystic_Medicine | 神秘医学 | 运用未知或未经证实医疗知识的水平。 |
 
-## 建筑  (12)
+## Architecture 建筑  (12)
 
 | lxsk_id | en_name | zh_name | description |
 |---|---|---|---|
@@ -60,7 +60,7 @@
 | LXSK_0044 | Biological_Construction | 生物建造 | 运用生物手段或生物体进行建造的水平。 |
 | LXSK_0045 | Arcane_Construction | 奥术建造 | 运用魔法进行建造的水平。 |
 
-## 探索  (11)
+## Exploration 探索  (11)
 
 | lxsk_id | en_name | zh_name | description |
 |---|---|---|---|
@@ -76,7 +76,7 @@
 | LXSK_0055 | Surveying | 测绘制图 | 快速测绘并制作实用地图的水平。 |
 | LXSK_0056 | Dimensional_Travel | 异度探索 | 探索非常规环境与跨维度往来的综合水平。 |
 
-## 运动  (10)
+## Athletics 运动  (10)
 
 | lxsk_id | en_name | zh_name | description |
 |---|---|---|---|
@@ -91,7 +91,7 @@
 | LXSK_0065 | Acrobatics | 体操杂技 | 协调肢体完成复杂动作的水平。 |
 | LXSK_0066 | Skiing | 滑雪 | 运用滑雪装备在雪地滑行的水平。 |
 
-## 种植  (22)
+## Cultivation 种植  (22)
 
 | lxsk_id | en_name | zh_name | description |
 |---|---|---|---|
@@ -118,7 +118,7 @@
 | LXSK_0087 | Magical_Crop_Farming | 魔法作物种植 | 种植魔法作物的水平。 |
 | LXSK_0088 | Xeno_Crop_Farming | 外星作物种植 | 种植外星作物或在外星种植作物的水平。 |
 
-## 养殖  (12)
+## Husbandry 养殖  (12)
 
 | lxsk_id | en_name | zh_name | description |
 |---|---|---|---|
@@ -135,7 +135,7 @@
 | LXSK_0099 | Specialty_Rearing | 特种养殖 | 饲养与繁育特种动物的水平。 |
 | LXSK_0100 | Anomalous_Creature_Rearing | 非常规生物养殖 | 饲养与繁育非常规生物的水平。 |
 
-## 加工  (20)
+## Processing 加工  (20)
 
 | lxsk_id | en_name | zh_name | description |
 |---|---|---|---|
@@ -160,7 +160,7 @@
 | LXSK_0119 | Papermaking | 造纸 | 将纤维原料制成纸浆并抄造纸张的水平。 |
 | LXSK_0120 | Salt_Making | 制盐 | 从咸水、盐矿中提取并精制盐类的水平。 |
 
-## 工业  (9)
+## Industrial 工业  (9)
 
 | lxsk_id | en_name | zh_name | description |
 |---|---|---|---|
@@ -174,7 +174,7 @@
 | LXSK_0128 | Explosives_Manufacture | 爆炸物制取 | 制取火药等爆炸物的水平。 |
 | LXSK_0129 | Solution_Preparation | 化学溶液制取 | 制取酸、碱等化学溶液的水平。 |
 
-## 制造  (28)
+## Craft 制造  (28)
 
 | lxsk_id | en_name | zh_name | description |
 |---|---|---|---|
@@ -207,7 +207,7 @@
 | LXSK_0156 | Arcane_Artifice | 法器制作 | 制作魔力驱动的各种器具的水平。 |
 | LXSK_0157 | Spirit_Crafting | 灵器制作 | 制作灵力驱动的各种器具的水平。 |
 
-## 轻型武器掌握  (26)
+## L_Weapon_Mastery 轻型武器掌握  (26)
 
 | lxsk_id | en_name | zh_name | description |
 |---|---|---|---|
@@ -238,7 +238,7 @@
 | LXSK_0182 | Buckler_Proficiency | 小盾精通 | 无需描述。 |
 | LXSK_0183 | Gauntlet_Shield_Proficiency | 手甲精通 | 无需描述。 |
 
-## 中型武器掌握  (30)
+## M_Weapon_Mastery 中型武器掌握  (30)
 
 | lxsk_id | en_name | zh_name | description |
 |---|---|---|---|
@@ -273,7 +273,7 @@
 | LXSK_0212 | Short_Halberd_Proficiency | 短戟精通 | 无需描述。 |
 | LXSK_0213 | Shield_Proficiency | 盾牌精通 | 无需描述。 |
 
-## 重型武器掌握  (22)
+## H_Weapon_Mastery 重型武器掌握  (22)
 
 | lxsk_id | en_name | zh_name | description |
 |---|---|---|---|
@@ -300,7 +300,7 @@
 | LXSK_0234 | Heavy_Ordnance_Proficiency | 重型火器精通 | 无需描述。 |
 | LXSK_0235 | Greatshield_Proficiency | 巨盾精通 | 无需描述。 |
 
-## 奥术  (17)
+## Arcane 奥术  (17)
 
 | lxsk_id | en_name | zh_name | description |
 |---|---|---|---|
@@ -322,7 +322,7 @@
 | LXSK_0251 | Shadow_Magic | 阴影魔法 |  |
 | LXSK_0252 | Sleep_Magic | 睡眠魔法 |  |
 
-## 秘轨  (7)
+## Spirit 秘轨  (7)
 
 | lxsk_id | en_name | zh_name | description |
 |---|---|---|---|
@@ -334,7 +334,7 @@
 | LXSK_0258 | Purification | 祓除 |  |
 | LXSK_0259 | Divination | 占卜 |  |
 
-## 炼金术  (8)
+## Alchemy 炼金术  (8)
 
 | lxsk_id | en_name | zh_name | description |
 |---|---|---|---|
@@ -347,7 +347,7 @@
 | LXSK_0266 | Inscription | 铭文术 |  |
 | LXSK_0267 | Amrita_Magic | 精华魔法 |  |
 
-## 厨艺  (1)
+## Culinary 厨艺  (1)
 
 | lxsk_id | en_name | zh_name | description |
 |---|---|---|---|
