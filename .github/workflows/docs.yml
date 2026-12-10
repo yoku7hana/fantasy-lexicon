@@ -24,7 +24,9 @@ jobs:
           python-version: "3.12"
 
       - name: sync
-        run: python .skarma/skarma.py sync .
+        run: |
+          python .skarma/skarma.py sync .
+          ls -R _hon
 
       - name: commit
         run: |
