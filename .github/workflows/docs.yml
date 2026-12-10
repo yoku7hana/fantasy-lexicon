@@ -28,8 +28,13 @@ jobs:
 
       - name: commit
         run: |
+          mkdir -p docs
           git config user.name  "skarma"
           git config user.email "actions@github.com"
-          git add docs
-          git commit -m "docs: regenerate" || exit 0
+          git add -A docs
+          if git diff --cached --quiet; then
+            echo "no changes"
+            exit 0
+          fi
+          git commit -m "docs: regenerate"
           git push
