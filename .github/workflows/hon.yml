@@ -48,45 +48,4 @@ jobs:
             exit 1
           fi
           git commit -m "docs: regenerate"
-          git pushname: docs
-
-on:
-  push:
-    branches: [main]
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  sync:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/checkout@v4
-        with:
-          repository: yoku7hana/skarma
-          path: .skarma
-
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-
-      - name: sync
-        run: |
-          python .skarma/skarma.py sync .
-          ls -R _hon
-
-      - name: commit
-        run: |
-          mkdir -p _hon
-          git config user.name  "skarma"
-          git config user.email "actions@github.com"
-          git add -A _hon
-          if git diff --cached --quiet; then
-            echo "no changes"
-            exit 0
-          fi
-          git commit -m "docs: regenerate"
           git push
