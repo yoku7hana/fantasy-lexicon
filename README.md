@@ -1,6 +1,5 @@
 # Fantasy Lexicon 幻想词库
-A bilingual (EN/CN) lexicon of enumerated information entries, numeric attribute keys, and proper nouns and terms for fictional works. All content is open-source under CC BY 4.0.<br>
-一个用于虚构作品的中英对照词条库，包含枚举信息条目、数值属性键，以及专有名词与术语。全部内容在 CC BY 4.0 下开源。
+A bilingual (EN/CN) lexicon of enumerated information entries, numeric attribute keys, and proper nouns and terms for fictional works. All rights to the works are waived under CC0 1.0. <br>一个用于虚构作品的中英对照词条库，包含枚举信息条目、数值属性键，以及专有名词与术语。以 CC0 1.0 放弃所有作品权利。
 
 ## 🌳 Directory Tree 目录树
 
@@ -17,11 +16,13 @@ A bilingual (EN/CN) lexicon of enumerated information entries, numeric attribute
 **专有名词、术语与标记系统。** info 与 stat 之外的补充内容。
 
 ## 🌱 Open Source 开源共享
-© 2026 yoku7hana. Licensed under CC BY 4.0.<br>
-所有内容在 CC BY 4.0 下开源。
 
-Free to use, share, adapt, and use commercially. Please give credit to yoku7hana.<br>
-自由使用、传播、修改，以及商业使用。请署名 yoku7hana。
+Public domain work. 2026 yoku7hana waived all rights to the works under CC0 1.0.<br>
+公有领域作品。2026 yoku7hana 以 CC0 1.0 放弃了所有作品权利。
+
+
+Free to use, share, adapt, and use commercially. <br>
+自由使用、传播、修改，以及商业使用。
 
 **⚠️ Disclaimer 免责声明**
 The author (yoku7hana) accepts no liability for any third-party use, adaptation, or derivative works of this content.<br>
