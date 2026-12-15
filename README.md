@@ -1,5 +1,5 @@
 # Fantasy Lexicon 幻想词库
-A bilingual (EN/CN) lexicon of enumerated information entries, numeric attribute keys, and proper nouns and terms for fictional works. All rights to the works are waived under CC0 1.0. <br>一个用于虚构作品的中英对照词条库，包含枚举信息条目、数值属性键，以及专有名词与术语。以 CC0 1.0 放弃所有作品权利。
+A bilingual (EN/CN) lexicon of enumerated information entries, numeric attribute keys, and proper nouns and terms for fictional works. Released into the public domain under CC0 1.0.<br>一个用于虚构作品的中英对照词条库，包含枚举信息条目、数值属性键，以及专有名词与术语。根据 CC0 1.0 进入公有领域。
 
 ## 🌳 Directory Tree 目录树
 
@@ -20,13 +20,12 @@ A bilingual (EN/CN) lexicon of enumerated information entries, numeric attribute
 Public domain work. 2026 yoku7hana waived all rights to the works under CC0 1.0.<br>
 公有领域作品。2026 yoku7hana 以 CC0 1.0 放弃了所有作品权利。
 
-
 Free to use, share, adapt, and use commercially. <br>
 自由使用、传播、修改，以及商业使用。
 
-**⚠️ Disclaimer 免责声明**
+**⚠️ Disclaimer 免责声明**<br>
 The creator (yoku7hana) accepts no liability for any third-party use, adaptation, or derivative works of this content.<br>
-作者（yoku7hana）不对本内容的任何第三方使用、改编或衍生作品承担责任。
+创作者（yoku7hana）不对本内容的任何第三方使用、改编或衍生作品承担责任。
 
 ## 🌿 List 列表
 Each volume's production stage is marked with [Feathercount](vocab/feathercount/).<br>
@@ -44,6 +43,6 @@ Each volume's production stage is marked with [Feathercount](vocab/feathercount/
 
 ### 📂 vocab list 词汇列表
 
- 2. ![Fledged 足以飞翔](vocab/feathercount/glyphs/LXVF_0003.png) [Starcount 星星计数器](vocab/starcount/)<br>
+1. ![Fledged 足以飞翔](vocab/feathercount/glyphs/LXVF_0003.png) [Starcount 星星计数器](vocab/starcount/)<br>
 2. ![Fledged 足以飞翔](vocab/feathercount/glyphs/LXVF_0003.png) [Feathercount 羽翼成熟度](vocab/feathercount/)
 3. ![Incubating 孵化中](vocab/feathercount/glyphs/LXVF_0001.png) [Omniladder 世界阶梯](vocab/omniladder/)
