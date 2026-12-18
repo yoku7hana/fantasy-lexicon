@@ -1,4 +1,4 @@
 lxig_id,en_name,zh_name,description
-lxig_0001,female,雌性,"-"
-lxig_0002,male,雄性,"-"
-lxig_0003,nonbinary,非二元,"-"
+LXIG_0001,female,雌性,"-"
+LXIG_0002,male,雄性,"-"
+LXIG_0003,nonbinary,非二元,"-"
